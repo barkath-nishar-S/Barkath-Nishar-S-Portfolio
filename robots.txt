@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace https://example.com with your deployed domain before publishing.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://barkath-nishar-s.github.io/Barkath-Nishar-S-Portfolio/sitemap.xml
