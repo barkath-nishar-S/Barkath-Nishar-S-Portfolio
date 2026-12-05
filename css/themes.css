@@ -1,0 +1,144 @@
+@property --accent-indigo { syntax: "<color>"; inherits: true; initial-value: #a63d33; }
+@property --accent-teal { syntax: "<color>"; inherits: true; initial-value: #c4652c; }
+@property --page { syntax: "<color>"; inherits: true; initial-value: #fff7ed; }
+@property --page-deep { syntax: "<color>"; inherits: true; initial-value: #f4e3d6; }
+@property --ink { syntax: "<color>"; inherits: true; initial-value: #322521; }
+@property --muted { syntax: "<color>"; inherits: true; initial-value: #71635d; }
+@property --line { syntax: "<color>"; inherits: true; initial-value: rgba(69, 42, 34, 0.14); }
+@property --glass { syntax: "<color>"; inherits: true; initial-value: rgba(255, 249, 242, 0.62); }
+@property --glass-strong { syntax: "<color>"; inherits: true; initial-value: rgba(255, 250, 245, 0.86); }
+@property --glass-line { syntax: "<color>"; inherits: true; initial-value: rgba(255, 255, 255, 0.74); }
+@property --surface { syntax: "<color>"; inherits: true; initial-value: rgba(255, 255, 255, 0.34); }
+@property --sky-top { syntax: "<color>"; inherits: true; initial-value: #fff5e8; }
+@property --sky-mid { syntax: "<color>"; inherits: true; initial-value: #f8ddd0; }
+@property --sky-bottom { syntax: "<color>"; inherits: true; initial-value: #f5e9d8; }
+@property --light-one { syntax: "<color>"; inherits: true; initial-value: rgba(242, 111, 69, 0.25); }
+@property --light-two { syntax: "<color>"; inherits: true; initial-value: rgba(246, 177, 91, 0.3); }
+@property --sun-core { syntax: "<color>"; inherits: true; initial-value: rgba(255, 190, 110, 0.84); }
+@property --sun-halo { syntax: "<color>"; inherits: true; initial-value: rgba(239, 94, 62, 0.24); }
+@property --haze { syntax: "<color>"; inherits: true; initial-value: rgba(240, 114, 85, 0.14); }
+@property --shadow-color { syntax: "<color>"; inherits: true; initial-value: rgba(103, 55, 39, 0.11); }
+
+:root {
+  transition: --accent-indigo 1200ms ease, --accent-teal 1200ms ease, --page 1400ms cubic-bezier(0.22, 1, 0.36, 1), --page-deep 1400ms ease, --ink 900ms ease, --muted 900ms ease, --line 900ms ease, --glass 1100ms ease, --glass-strong 1100ms ease, --glass-line 1100ms ease, --surface 1100ms ease, --sky-top 1600ms cubic-bezier(0.22, 1, 0.36, 1), --sky-mid 1600ms cubic-bezier(0.22, 1, 0.36, 1), --sky-bottom 1600ms cubic-bezier(0.22, 1, 0.36, 1), --light-one 1600ms ease, --light-two 1600ms ease, --sun-core 1600ms ease, --sun-halo 1600ms ease, --haze 1600ms ease, --shadow-color 1000ms ease;
+  color-scheme: light;
+  --accent-indigo: #a63d33;
+  --accent-teal: #c4652c;
+  --porcelain: #fff7ed;
+  --midnight: #10131d;
+  --ink: #322521;
+  --muted: #71635d;
+  --line: rgba(69, 42, 34, 0.14);
+  --glass: rgba(255, 249, 242, 0.62);
+  --glass-strong: rgba(255, 250, 245, 0.86);
+  --glass-line: rgba(255, 255, 255, 0.74);
+  --surface: rgba(255, 255, 255, 0.34);
+  --page: var(--porcelain);
+  --page-deep: #f2dfd0;
+  --sky-top: #fff5e8;
+  --sky-mid: #f8ddd0;
+  --sky-bottom: #f5e9d8;
+  --light-one: rgba(242, 111, 69, 0.25);
+  --light-two: rgba(246, 177, 91, 0.3);
+  --sun-core: rgba(255, 190, 110, 0.84);
+  --sun-halo: rgba(239, 94, 62, 0.24);
+  --haze: rgba(240, 114, 85, 0.14);
+  --shadow-color: rgba(103, 55, 39, 0.11);
+  --theme-transition: background-color 1400ms cubic-bezier(0.22, 1, 0.36, 1), color 900ms ease, border-color 900ms ease, box-shadow 900ms ease;
+}
+
+:root[data-theme="morning"] {
+  color-scheme: light;
+  --accent-indigo: #a63d33;
+  --accent-teal: #c4652c;
+  --page: #fff7ed;
+  --page-deep: #f4e3d6;
+  --ink: #322521;
+  --muted: #71635d;
+  --line: rgba(69, 42, 34, 0.14);
+  --glass: rgba(255, 249, 242, 0.62);
+  --glass-strong: rgba(255, 250, 245, 0.88);
+  --glass-line: rgba(255, 255, 255, 0.76);
+  --surface: rgba(255, 255, 255, 0.38);
+  --sky-top: #fff5e8;
+  --sky-mid: #f8ddd0;
+  --sky-bottom: #f5e9d8;
+  --light-one: rgba(242, 111, 69, 0.25);
+  --light-two: rgba(246, 177, 91, 0.3);
+  --sun-core: rgba(255, 190, 110, 0.84);
+  --sun-halo: rgba(239, 94, 62, 0.24);
+  --haze: rgba(240, 114, 85, 0.14);
+  --shadow-color: rgba(103, 55, 39, 0.11);
+}
+
+:root[data-theme="afternoon"] {
+  color-scheme: light;
+  --accent-indigo: #a8332c;
+  --accent-teal: #a8731c;
+  --page: #fff8e9;
+  --page-deep: #f3e7c8;
+  --ink: #33261f;
+  --muted: #716357;
+  --line: rgba(75, 50, 31, 0.14);
+  --glass: rgba(255, 251, 239, 0.66);
+  --glass-strong: rgba(255, 252, 243, 0.9);
+  --glass-line: rgba(255, 255, 255, 0.8);
+  --surface: rgba(255, 255, 255, 0.44);
+  --sky-top: #fff6e2;
+  --sky-mid: #f9e5bf;
+  --sky-bottom: #f8edd6;
+  --light-one: rgba(215, 72, 49, 0.16);
+  --light-two: rgba(255, 195, 74, 0.34);
+  --sun-core: rgba(255, 210, 115, 0.78);
+  --sun-halo: rgba(235, 119, 53, 0.2);
+  --haze: rgba(247, 177, 70, 0.16);
+  --shadow-color: rgba(98, 65, 27, 0.1);
+}
+
+:root[data-theme="evening"] {
+  color-scheme: light;
+  --accent-indigo: #9c3d79;
+  --accent-teal: #7052a8;
+  --page: #fbf0f0;
+  --page-deep: #efdce7;
+  --ink: #34242f;
+  --muted: #75626f;
+  --line: rgba(65, 41, 58, 0.15);
+  --glass: rgba(255, 245, 249, 0.64);
+  --glass-strong: rgba(255, 247, 250, 0.9);
+  --glass-line: rgba(255, 255, 255, 0.8);
+  --surface: rgba(255, 255, 255, 0.4);
+  --sky-top: #f9dbe5;
+  --sky-mid: #edc5dc;
+  --sky-bottom: #ddd0eb;
+  --light-one: rgba(232, 72, 146, 0.23);
+  --light-two: rgba(117, 75, 169, 0.22);
+  --sun-core: rgba(255, 184, 172, 0.7);
+  --sun-halo: rgba(226, 77, 151, 0.23);
+  --haze: rgba(186, 98, 172, 0.2);
+  --shadow-color: rgba(83, 44, 75, 0.12);
+}
+
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --accent-indigo: #8398ff;
+  --accent-teal: #67b9d8;
+  --page: #091426;
+  --page-deep: #0e1d36;
+  --ink: #f0f3ff;
+  --muted: #aab8d2;
+  --line: rgba(214, 226, 255, 0.15);
+  --glass: rgba(16, 29, 52, 0.66);
+  --glass-strong: rgba(15, 27, 49, 0.9);
+  --glass-line: rgba(221, 233, 255, 0.19);
+  --surface: rgba(209, 225, 255, 0.055);
+  --sky-top: #071022;
+  --sky-mid: #0c1b35;
+  --sky-bottom: #132543;
+  --light-one: rgba(65, 104, 210, 0.22);
+  --light-two: rgba(42, 151, 192, 0.15);
+  --sun-core: rgba(104, 132, 227, 0.1);
+  --sun-halo: rgba(83, 119, 220, 0.19);
+  --haze: rgba(102, 156, 214, 0.12);
+  --shadow-color: rgba(0, 0, 0, 0.32);
+}

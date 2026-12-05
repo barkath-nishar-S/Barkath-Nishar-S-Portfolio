@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f6f2"/>
+  <circle cx="900" cy="315" r="248" fill="none" stroke="#d7d4cb"/>
+  <ellipse cx="900" cy="315" rx="250" ry="120" fill="none" stroke="#4338ca" stroke-opacity=".35" transform="rotate(-36 900 315)"/>
+  <ellipse cx="900" cy="315" rx="250" ry="120" fill="none" stroke="#0d9488" stroke-opacity=".4" transform="rotate(50 900 315)"/>
+  <circle cx="900" cy="315" r="115" fill="#fff" fill-opacity=".7" stroke="#fff"/>
+  <text x="900" y="337" fill="#20232c" font-family="Arial,sans-serif" font-size="94" text-anchor="middle" letter-spacing="-12">BN<tspan fill="#0d9488">.</tspan></text>
+  <text x="105" y="256" fill="#696b72" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">COMPUTER SCIENCE · WEB · DIGITAL</text>
+  <text x="100" y="350" fill="#20232c" font-family="Arial,sans-serif" font-size="72" font-weight="600" letter-spacing="-4">Barkath Nishar S</text>
+  <text x="105" y="414" fill="#696b72" font-family="Arial,sans-serif" font-size="25">A little bit of logic. A lot of curiosity.</text>
+</svg>
